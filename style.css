@@ -1,0 +1,106 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f1e8;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #c60b1e;
+  color: #ffffff;
+  text-align: center;
+  padding: 30px;
+}
+
+header h1 {
+  font-family: Georgia, serif;
+  font-size: 48px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+nav {
+  background-color: #ffc400;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: #222222;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 25px;
+  margin: 0 100px;
+}
+
+nav a:hover {
+  color: #c60b1e;
+  text-decoration: underline;
+}
+
+main {
+  max-width: 850px;
+  margin: 25px auto;
+  padding: 15px 25px;
+}
+
+section {
+  margin-bottom: 35px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #d8d1c5;
+}
+
+h2 {
+  color: #c60b1e;
+  font-family: Georgia, serif;
+  font-size: 26px;
+  letter-spacing: 1px;
+}
+
+p {
+  line-height: 1.8;
+  font-size: 16px;
+  font-family: Arial, sans-serif;
+}
+
+img {
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  display: block;
+  margin: 20px auto;
+  border-radius: 5px;
+}
+
+ul {
+  line-height: 1.8;
+}
+
+li {
+  padding-left: 5px;
+}
+
+footer {
+  background-color: #333333;
+  color: #ffffff;
+  text-align: center;
+  padding: 12px;
+  margin-top: 25px;
+}
+
+footer p {
+  font-family: Georgia, serif;
+  letter-spacing: 1px;
+}
+
+.booking {
+  font-family: Georgia, serif;
+  color: #c60b1e;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: center;
+}
+
